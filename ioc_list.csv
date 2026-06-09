@@ -1,0 +1,9 @@
+type,value,description,source,severity
+ip,192.0.2.1,Known C2 server,ThreatFox,CRITICAL
+ip,198.51.100.99,Phishing campaign origin,OSINT,HIGH
+ip,203.0.113.42,Botnet node,AlienVault OTX,HIGH
+domain,evil.example.com,Malware distribution domain,AlienVault OTX,HIGH
+domain,phish-login.net,Credential phishing page,PhishTank,CRITICAL
+domain,c2-panel.xyz,Command and control panel,ThreatFox,CRITICAL
+hash,d41d8cd98f00b204e9800998ecf8427e,Test hash (empty file),VirusTotal,LOW
+hash,44d88612fea8a8f36de82e1278abb02f,EICAR test signature,VirusTotal,MEDIUM

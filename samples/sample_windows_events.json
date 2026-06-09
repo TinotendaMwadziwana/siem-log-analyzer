@@ -1,0 +1,64 @@
+[
+  {
+    "EventID": 4625,
+    "TimeCreated": "2025-06-09T13:14:20Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "Administrator",
+    "IpAddress": "192.168.1.105",
+    "Message": "An account failed to log on. Failure reason: Unknown user name or bad password."
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2025-06-09T13:14:21Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "Administrator",
+    "IpAddress": "192.168.1.105",
+    "Message": "An account failed to log on. Failure reason: Unknown user name or bad password."
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2025-06-09T13:14:22Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "Administrator",
+    "IpAddress": "192.168.1.105",
+    "Message": "An account failed to log on. Failure reason: Unknown user name or bad password."
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2025-06-09T13:14:23Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "Administrator",
+    "IpAddress": "192.168.1.105",
+    "Message": "An account failed to log on. Failure reason: Unknown user name or bad password."
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2025-06-09T13:14:24Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "Administrator",
+    "IpAddress": "192.168.1.105",
+    "Message": "An account failed to log on. Failure reason: Unknown user name or bad password."
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2025-06-09T14:00:00Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "svc_backup",
+    "IpAddress": "10.0.0.20",
+    "Message": "An account was successfully logged on."
+  },
+  {
+    "EventID": 4688,
+    "TimeCreated": "2025-06-09T14:05:00Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "svc_backup",
+    "Message": "A new process has been created. Process: powershell.exe Parent: apache2.exe"
+  },
+  {
+    "EventID": 1102,
+    "TimeCreated": "2025-06-09T14:10:00Z",
+    "Computer": "WIN-SERVER01",
+    "SubjectUserName": "SYSTEM",
+    "Message": "The audit log was cleared."
+  }
+]

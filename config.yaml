@@ -1,0 +1,95 @@
+##############################################
+# SIEM Log Analyzer - Configuration
+##############################################
+
+analysis:
+  max_file_size_mb: 500
+  encoding: "utf-8"
+  timezone: "UTC"
+
+rules:
+  brute_force:
+    enabled: true
+    threshold: 5          # failed attempts before alert
+    window_seconds: 60
+    severity: CRITICAL
+    mitre: T1110
+
+  privilege_escalation:
+    enabled: true
+    commands: ["sudo", "su -", "su root", "pkexec"]
+    business_hours_start: "08:00"
+    business_hours_end: "18:00"
+    alert_outside_hours: true
+    severity: HIGH
+    mitre: T1078
+
+  lateral_movement:
+    enabled: true
+    protocol: ssh
+    min_unique_hosts: 3   # SSH to 3+ internal hosts from same source
+    window_minutes: 30
+    internal_subnets:
+      - "10.0.0.0/8"
+      - "172.16.0.0/12"
+      - "192.168.0.0/16"
+    severity: HIGH
+    mitre: T1021
+
+  data_exfiltration:
+    enabled: true
+    outbound_threshold_mb: 100
+    window_minutes: 10
+    severity: CRITICAL
+    mitre: T1041
+
+  persistence:
+    enabled: true
+    patterns:
+      - "crontab -e"
+      - "cron.d"
+      - "at "
+      - "systemctl enable"
+      - "rc.local"
+    severity: MEDIUM
+    mitre: T1053
+
+  defense_evasion:
+    enabled: true
+    patterns:
+      - "rm -rf /var/log"
+      - "echo > /var/log"
+      - "shred"
+      - "auditctl -e 0"
+      - "service auditd stop"
+    severity: CRITICAL
+    mitre: T1070
+
+  suspicious_process:
+    enabled: true
+    suspicious_parents:
+      - "apache2"
+      - "nginx"
+      - "httpd"
+      - "php"
+      - "python"
+    child_shells:
+      - "/bin/sh"
+      - "/bin/bash"
+      - "cmd.exe"
+      - "powershell.exe"
+    severity: HIGH
+    mitre: T1059
+
+reporting:
+  output_dir: "reports"
+  formats:
+    - html
+    - json
+  include_raw_logs: false   # set true to embed raw log lines in report
+  max_events_in_report: 500
+
+splunk:
+  sourcetype: "siem_analyzer"
+  host_field: "hostname"
+  batch_size: 100
