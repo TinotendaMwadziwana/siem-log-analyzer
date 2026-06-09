@@ -1,10 +1,10 @@
-# 🔍 SIEM Log Analyzer & Threat Detector
+# SIEM Log Analyzer & Threat Detector
 
 A Python-based security tool that parses, analyzes, and detects threats in log files — with optional Splunk integration for enterprise SIEM environments. Built to support SOC analysts, IT auditors, and cybersecurity professionals in identifying Indicators of Compromise (IOCs), anomalous behavior, and policy violations.
 
 ---
 
-## 📌 Features
+## Features
 
 - **Multi-format log parsing** — supports Syslog, Windows Event Logs (EVTX/JSON), Apache/Nginx access logs, and generic CSV logs
 - **Threat detection engine** — rule-based detection for brute force, privilege escalation, lateral movement, and data exfiltration patterns
@@ -16,7 +16,7 @@ A Python-based security tool that parses, analyzes, and detects threats in log f
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 siem-log-analyzer/
@@ -49,7 +49,7 @@ siem-log-analyzer/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ```bash
 # Clone the repository
@@ -69,7 +69,7 @@ cp .env.example .env
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Analyze a log file
 
@@ -98,7 +98,7 @@ python src/analyzer.py --file samples/sample_syslog.log --type syslog --report h
 
 ---
 
-## 🛡️ Detection Rules
+## Detection Rules
 
 Detections are configured in `config.yaml`. Current built-in rules:
 
@@ -114,7 +114,7 @@ Detections are configured in `config.yaml`. Current built-in rules:
 
 ---
 
-## 🔗 Splunk Integration
+## Splunk Integration
 
 Set your Splunk HEC credentials in `.env`:
 
@@ -130,7 +130,7 @@ Events are forwarded with sourcetype `siem_analyzer` and include the original lo
 
 ---
 
-## 📊 Sample Report Output
+## Sample Report Output
 
 ```
 ╔══════════════════════════════════════════════════╗
@@ -162,7 +162,7 @@ DETECTIONS:
 
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 pytest tests/ -v
@@ -170,13 +170,13 @@ pytest tests/ -v
 
 ---
 
-## 📐 Architecture
+## Architecture
 
 See [docs/architecture.md](docs/architecture.md) for a full breakdown of the data flow and component design.
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 Edit `config.yaml` to tune detection thresholds, add custom rules, or disable specific detections:
 
@@ -193,13 +193,13 @@ rules:
 
 ---
 
-## 📄 License
+## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 👤 Author
+## Author
 
 **Tinotenda Edington Mwadziwana**  
 CISA | M.S. Cybersecurity  
